@@ -158,7 +158,7 @@ public class StudentInterface extends JFrame {
         pagePanel.revalidate();
         pagePanel.repaint();
     }
-
+                                                                            
     // STUDENT PAGE
     private JPanel createStudentPage() {
 
